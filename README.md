@@ -101,6 +101,24 @@ AI Engineer | LLMs • Agentic AI • RAG | FastAPI • Python | Azure Cloud •
       </a>
     </td>
   </tr>
+    <tr>
+    <td width="50%" valign="top">
+      <h3>⚖️ Supreme Court Judgment Recommendation System</h3>
+      <p>AI-powered legal judgment recommendation system that retrieves semantically relevant Supreme Court of Pakistan judgments using Retrieval-Augmented Generation (RAG). Uses BGE embeddings, Qdrant vector search, and GPT-Neo 1.3B to generate context-aware legal responses through a Flask web interface.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+      </p>
+      <a href="https://github.com/Dilshad-Alee/sc-case-recommender">
+        <img src="https://img.shields.io/badge/View%20Repo-7e15f7?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
 
   <tr>
     <td width="50%" valign="top">
